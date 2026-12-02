@@ -4,6 +4,12 @@
 
 'use strict';
 
+/* ── Guest Name ── */
+document.addEventListener('DOMContentLoaded', () => {
+  const guestName = new URLSearchParams(window.location.search).get('to')?.trim().slice(0, 40);
+  if (guestName) document.getElementById('guestName').textContent = guestName;
+});
+
 /* ── Loading Screen ── */
 window.addEventListener('load', () => {
   setTimeout(() => {
